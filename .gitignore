@@ -1,0 +1,9 @@
+venv/
+env/
+
+
+__pycache__/
+*.pyc
+
+
+# loggedin_2024_2_docentes.csv
